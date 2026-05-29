@@ -1,0 +1,12 @@
+# Aplikasi Sistem Rekomendasi Makanan v3.0
+# Fixed dependency
+
+streamlit==1.35.0
+pandas==2.2.2
+numpy==1.26.4
+plotly==5.22.0
+matplotlib==3.8.4
+scipy==1.13.1
+
+# Fix: Specify rich version yang compatible dengan streamlit 1.35.0
+rich==13.7.0
